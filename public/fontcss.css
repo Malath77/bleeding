@@ -1,0 +1,13 @@
+@font-face {
+    font-family: caveat;
+    font-style: normal;
+    font-weight: normal;
+    src: url('{{ asset('fonts/caveat.ttf') }}') format('truetype');
+}
+
+@font-face {
+    font-family: Arial;
+    font-style: normal;
+    font-weight: normal;
+    src: url('{{ asset('fonts/Arial.ttf') }}') format('truetype');
+}

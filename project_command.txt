@@ -1,0 +1,93 @@
+تثبيت بيئة لارافل و ينفذ مرة واحدة فقط على مستوى الحاسب
+composer global require laravel/installer
+
+
+انشاء المشروع
+composer create-project --prefer-dist laravel/laravel:^8.0 bleeding
+
+================================================
+composer require yoeunes/toastr
+
+Then add the service provider to config/app.php. In Laravel versions 5.5 and beyond, this step can be skipped if package auto-discovery is enabled.
+
+'providers' => [
+    ...
+    Yoeunes\Toastr\ToastrServiceProvider::class
+    ...
+];
+
+php artisan vendor:publish --provider="Yoeunes\Toastr\ToastrServiceProvider"
+
+php artisan vendor:publish
+
+===========================
+
+
+
+php artisan make:controller BaseController
+
+php artisan make:model Admin -mcr
+php artisan make:model patient -mcr
+php artisan make:model Specialist  -mcr
+php artisan make:model Doctor -mcr
+php artisan make:model Image -mcr
+
+===========================
+php artisan make:seeder CreateAdminUserSeeder
+php artisan make:seeder CreatePatientSeeder
+php artisan make:seeder CreateSpecialistSeeder
+php artisan make:seeder CreateDoctorSeeder
+
+
+===========================
+ننشئ داتابيز ضمن phpmyadmin
+نسميها
+bleed_db
+
+نربط المشروع مع الداتابيز السابقة عن طريق ملف
+env
+
+نصمم الجداول في ملفات migration
+
+نعدل ملفات ال models
+
+نعدل ملفات انشاء المستخدمين seeder
+
+ننشئ الداتابيز عن طريق الامر
+php artisan migrate:fresh
+
+ننشئ المستخدمين للتجربة عن طريق الامر
+
+php artisan db:seed
+
+نكتب التوابع ضمن المتحكمات
+
+نضع تسميات للتوابع ضمن ملف الراوت web
+ليتم استدعاءها ضمن الواجهات
+
+نصمم واجهات الموقع ضمن مجلد
+resource\views
+
+نشغل المشروع عن طريق الامر
+
+php artisan serve
+
+ننسخ الرابط
+http://127.0.0.1:8000
+الى المستعرض و نتصفح الموقع
+
+admin@email.com
+12345678
+=========================
+
+for login
+
+admin
+12345678
+
+doctor1
+12345678
+
+raradiologist1
+12345678
+
