@@ -1,64 +1,162 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400"></a></p>
+# Internal Brain Bleeding Detection System
 
-<p align="center">
-<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+AI-powered web application that automatically detects **intracranial hemorrhage** from CT scans using **hybrid deep learning algorithms**, providing doctors and radiologists with fast, accurate diagnostic support.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## Project Overview
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+**Intracranial hemorrhage**—bleeding within the brain—is a medical emergency requiring immediate intervention. Traditional CT scan analysis by radiologists is time-intensive and vulnerable to human error, particularly during high-pressure emergency scenarios.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+This project delivers an **AI-driven medical system** that:
+- Processes brain CT images automatically
+- Identifies internal bleeding presence and location  
+- Enables faster clinical decision-making
 
-## Learning Laravel
+Built as a **web-based platform** with integrated **hybrid deep learning** for superior detection accuracy.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 1500 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Objectives
 
-## Laravel Sponsors
+- Early detection of brain hemorrhage via CT scan analysis
+- Minimize emergency diagnosis time  
+- Achieve superior accuracy through hybrid deep learning
+- Deliver intuitive hospital web system
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+---
 
-### Premium Partners
+## System Actors
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+| Actor | Responsibilities |
+|-------|------------------|
+| **Admin** | User management, patient registration, system oversight |
+| **Doctor** | CT scan requests, AI result review, treatment recommendations |
+| **Radiologist** | CT image upload, AI analysis verification |
+| **AI System** | Automated CT image analysis and hemorrhage detection |
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## System Architecture
 
-## Code of Conduct
+**Three-Layer Design**:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+**1. Front-End Layer**
+- Role-specific interfaces (Admin/Doctor/Radiologist)
+- CT upload forms and result dashboards
 
-## Security Vulnerabilities
+**2. Back-End Layer**  
+- Authentication and role-based access control
+- Workflow orchestration and database operations
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+**3. AI Engine Layer**
+- Image preprocessing pipeline
+- Feature extraction and analysis
+- Hybrid deep learning hemorrhage detection
 
-## License
+---
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## AI Model Details
+
+**Model Architecture**: Hybrid Deep Learning
+- **Foundation**: Convolutional Neural Networks (CNNs)
+- **Transfer Learning**: Pre-trained model adaptation
+- **Attention Mechanisms**: Region-of-interest focus on bleeding areas
+
+**Technical Stack**:
+
+TensorFlow • NumPy • Pandas • OpenCV • OS
+
+**Performance Metrics**:
+- **Accuracy**: 94%+
+- **Advantage**: Rapid convergence via fine-tuning
+
+---
+
+## Dataset Information
+
+**Source**: Kaggle + The Cancer Imaging Archive
+
+- 2,500+ brain window CT images
+- 2,500+ bone window CT images
+- 318 hemorrhage-labeled masks
+- 82 patients (30 slices/patient)
+- Patient metadata CSVs
+
+**Dataset Link**: [Kaggle CT Images](https://www.kaggle.com/datasets/vbookshelf/computed-tomography-ct-images)
+
+> *Note: Full dataset and trained models excluded from repository (size constraints)*
+
+---
+
+## Technology Stack
+
+**Front-End**  
+HTML • CSS • JavaScript • Bootstrap
+
+**Back-End**  
+PHP (Laravel Framework) • MySQL Database
+
+**AI Processing**  
+Python • TensorFlow • NumPy • Pandas
+
+---
+
+## Database Schema
+
+**Primary Tables**:
+
+Admin, Doctor, Radiologist, Patient, CT Images, Diagnosis Results
+
+**Design Principles**:
+- Data integrity enforcement
+- Secure role-based access  
+- Scalable architecture
+
+---
+
+## Non-Functional Requirements
+
+- **Accuracy**: Medical-grade detection precision
+- **Performance**: Rapid emergency response capability
+- **Security**: Protected medical data handling
+- **Scalability**: Hospital deployment ready
+- **Usability**: Clinician-optimized interfaces
+
+---
+
+## Implementation Challenges
+
+- **Model Performance**: Traditional CNN/YOLO insufficient → Hybrid solution adopted
+- **Environment**: Python-TensorFlow version conflicts resolved
+- **User Experience**: Medical workflow iterations required
+- **Data Security**: Enhanced validation implemented
+
+---
+
+## Future Enhancements
+
+- Precision improvements (false positive reduction)
+- Expanded medical case datasets
+- Real-time processing capability
+- Hospital deployment (PACS integration)
+- Mobile application (Flutter)
+- Advanced deep learning experimentation
+
+---
+
+## Project Team
+
+**Developers**:
+
+- **Malath Abdulghani**
+- **Ghala Abdullah**
+- **Aseel Fadi**
+
+**Academic Supervisor**: Dr. Jenni Kommineni
+
+---
+
+## License Notice
+
+Academic graduation project for B.Sc. Computer Science. Research and educational use authorized.
